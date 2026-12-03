@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fc">
+  <meta name="description" content="Portafolio de Alexiel Retamales, desarrollador fullstack junior. Proyectos, tecnologías y contacto.">
+  <meta name="author" content="Alexiel Retamales">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="Alexiel Retamales | Portafolio Fullstack">
+  <meta property="og:description" content="Proyectos, tecnologías y perfil profesional de Alexiel Retamales, desarrollador fullstack junior.">
+  <title>Alexiel Retamales | Portafolio Fullstack</title>
+  <link id="site-favicon" rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=New+Rocker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body id="inicio">
+  <div class="site-shell">
+    <header class="masthead">
+      <div class="masthead-copy">
+        <p class="masthead-kicker">Portafolio profesional · 2026</p>
+        <h1>Alexiel Retamales</h1>
+        <p class="masthead-role">Desarrollador Fullstack Junior</p>
+        <p class="masthead-summary">Desarrollo soluciones según los requerimientos, con atención al detalle y foco en detectar y corregir errores.</p>
+        <div class="hero-actions">
+          <a class="hero-link" href="#proyectos">Explorar proyectos <span aria-hidden="true">↓</span></a>
+          <a class="hero-link hero-link-secondary" href="https://github.com/alexielra2008-web" target="_blank" rel="noopener noreferrer">Mi GitHub <span aria-hidden="true">↗</span></a>
+          <a class="hero-link hero-link-secondary" href="#contacto">Contactarme <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero-emblem" aria-hidden="true">
+        <span class="emblem-orbit"></span>
+        <span class="emblem-reticle-orbit">
+          <svg class="emblem-reticle" viewBox="0 0 100 100" focusable="false">
+            <path d="M50 12 46 3 50 6 54 3Z"></path>
+            <path d="M50 12 46 3 50 6 54 3Z" transform="rotate(90 50 50)"></path>
+            <path d="M50 12 46 3 50 6 54 3Z" transform="rotate(180 50 50)"></path>
+            <path d="M50 12 46 3 50 6 54 3Z" transform="rotate(270 50 50)"></path>
+          </svg>
+        </span>
+        <span class="emblem-spark emblem-spark-one">✦</span>
+        <span class="emblem-spark emblem-spark-two">✧</span>
+        <span class="emblem-initial">A</span>
+        <span class="emblem-caption">AR · FULLSTACK</span>
+      </div>
+    </header>
+
+    <nav class="widget navigation-widget" aria-label="Navegación principal">
+      <h2>El portal</h2>
+      <ul class="nav-list">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#tecnologias">Tecnologías</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar al estilo gótico" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+        <span data-theme-label>Estilo gótico</span>
+      </button>
+    </nav>
+
+    <div class="layout">
+      <main class="content-column main-content">
+        <section class="content-section" id="sobre-mi">
+          <p class="eyebrow">Perfil profesional <span class="eyebrow-line"></span></p>
+          <h2 class="section-title">Sobre mí</h2>
+          <div class="profile-intro">
+            <img class="profile-photo" src="assets/images/alexiel-retamales.png" alt="Retrato de Alexiel Retamales" width="252" height="278">
+            <div>
+              <p class="intro-lead">Soy desarrollador fullstack junior. Mi primer interés en programación nació de los videojuegos y de la idea de crear los míos.</p>
+              <p>Durante mi formación trabajé en proyectos de desarrollo web y software, integrando interfaces, lógica y bases de datos. Me interesa el desarrollo de videojuegos y también me adapto a tareas de desarrollo y verificación de errores.</p>
+            </div>
+          </div>
+          <div class="profile-focus">
+            <span class="focus-icon" aria-hidden="true">⌕</span>
+            <p><strong>Mi enfoque</strong><br>Revisar, encontrar errores y probar distintas formas de corregirlos.</p>
+          </div>
+          <div class="profile-tags" aria-label="Áreas de interés">
+            <span>Desarrollo fullstack</span>
+            <span>Videojuegos</span>
+            <span>Detección y corrección de errores</span>
+          </div>
+        </section>
+
+        <section class="content-section" id="proyectos">
+          <p class="eyebrow">Trabajo aplicado <span class="eyebrow-line"></span></p>
+          <h2 class="section-title">Proyectos</h2>
+          <p class="section-intro">Proyectos formativos y colaborativos, con distintos desafíos de desarrollo, coordinación e investigación.</p>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-art">
+                <img src="assets/images/cinepedia.png" alt="Captura de CinePedia mostrando el listado de películas" width="1353" height="528" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <p class="project-index">01 / APLICACIÓN WEB</p>
+                <h3>CinePedia</h3>
+                <p>Aplicación para registrar películas con trama y año de estreno, guardarlas en favoritos y dejar comentarios. Proyecto de certificación Skillnest, desarrollado por mí de principio a fin.</p>
+                <div class="project-tags" aria-label="Tecnologías de CinePedia">
+                  <span>Python</span><span>Flask</span><span>MySQL</span><span>Jinja</span><span>Bootstrap</span>
+                </div>
+                <div class="project-actions">
+                  <a class="button-link" href="https://github.com/alexielra2008-web/skillnest_fullStack_Python/tree/main/core/certificacion(1)_CinePedia" target="_blank" rel="noopener noreferrer">Ver código en GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-art">
+                <img src="assets/images/lumenia.png" alt="Captura de Lumenia presentando la plataforma de atención psicológica" width="761" height="359" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <p class="project-index">02 / PROYECTO COLABORATIVO</p>
+                <h3>Lumenia</h3>
+                <p>Plataforma para solicitar y consultar horas de atención psicológica del liceo. Fui líder del equipo: definí requerimientos y coordiné el trabajo con atención al plazo.</p>
+                <div class="project-tags" aria-label="Tecnologías del proyecto Lumenia">
+                  <span>Python</span><span>Flask</span><span>SQLite</span><span>HTML</span><span>CSS</span>
+                </div>
+                <p class="project-role"><strong>Equipo:</strong> Ignacio Díaz, programación principal; Mauricio Rivera, diseño web.</p>
+                <div class="project-actions">
+                  <a class="button-link" href="https://github.com/11gnacio/ppth2" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a>
+                  <a class="button-link" href="#video">Ver demostración <span aria-hidden="true">↓</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-art">
+                <img src="assets/images/headsafe.png" alt="Captura de HeadSafe mostrando su sitio web y un casco con sistema de respuesta" width="1351" height="562" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <p class="project-index">03 / INVESTIGACIÓN COLABORATIVA</p>
+                <h3>HeadSafe</h3>
+                <p>Prototipo conceptual para detectar impactos y escalar alertas de emergencia. Investigué el hardware requerido, los ODS relacionados y estadísticas que respaldan la problemática.</p>
+                <div class="project-tags" aria-label="Tecnologías del sitio HeadSafe">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GSAP</span>
+                </div>
+                <p class="project-role"><strong>Equipo:</strong> Luis Echeverría, líder; Alexander Pino, colíder; Juan Prevals, programación; Martín Acevedo, investigación.</p>
+                <div class="project-actions">
+                  <a class="button-link" href="https://juanprevals.github.io/headsafe/" target="_blank" rel="noopener noreferrer">Ver sitio del proyecto <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section" id="video">
+          <p class="eyebrow">Presentación audiovisual <span class="eyebrow-line"></span></p>
+          <h2 class="section-title">Demostración de Lumenia</h2>
+          <p class="section-intro">Video del proyecto colaborativo Lumenia. Se quitó la pista de audio del archivo.</p>
+          <div class="video-frame">
+            <video controls playsinline preload="metadata" aria-label="Video de demostración del proyecto Lumenia">
+              <source src="assets/video/lumenia-demo.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+            </video>
+          </div>
+        </section>
+
+        <section class="content-section" id="contacto">
+          <p class="eyebrow">¿Tienes una idea o propuesta?</p>
+          <h2 class="section-title">Hablemos</h2>
+          <p>Para conversar sobre oportunidades laborales o de práctica, proyectos o colaboración, puedes escribirme por estos medios.</p>
+          <div class="contact-actions">
+            <a class="contact-link" href="mailto:el.ratamales@gmail.com">✉ el.ratamales@gmail.com</a>
+            <a class="contact-link" href="https://www.linkedin.com/in/alexiel-samir-retamales-alegria-a6a7ba3b9" target="_blank" rel="noopener noreferrer">Mi LinkedIn ↗</a>
+          </div>
+        </section>
+      </main>
+
+      <aside class="sidebar" aria-label="Redes, habilidades y novedades">
+        <section class="widget social-widget" aria-labelledby="redes-titulo">
+          <h2 id="redes-titulo">Conéctate</h2>
+          <ul class="social-list">
+            <li><a href="https://www.linkedin.com/in/alexiel-samir-retamales-alegria-a6a7ba3b9" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+            <li><a href="https://github.com/alexielra2008-web" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+            <li><a href="mailto:el.ratamales@gmail.com">Escríbeme por correo</a></li>
+          </ul>
+        </section>
+
+        <section class="widget counter-widget" aria-labelledby="visitas-titulo">
+          <h2 id="visitas-titulo">Contador retro</h2>
+          <div class="counter" aria-live="polite" aria-label="Visitas en este navegador"><span id="visit-count">000001</span></div>
+          <p class="counter-caption">visitas desde este navegador</p>
+        </section>
+
+        <section class="widget skills-widget" id="tecnologias">
+          <h2>Tecnologías &amp; habilidades</h2>
+          <div class="skill-group">
+            <h3>Desarrollo</h3>
+            <ul class="skills-list">
+              <li class="skill-item">HTML5</li>
+              <li class="skill-item">CSS3</li>
+              <li class="skill-item">JavaScript</li>
+              <li class="skill-item">Python</li>
+              <li class="skill-item">Flask</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Datos y herramientas</h3>
+            <ul class="skills-list">
+              <li class="skill-item">MySQL</li>
+              <li class="skill-item">SQLite</li>
+              <li class="skill-item">Git &amp; GitHub</li>
+              <li class="skill-item">Bootstrap</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Enfoque de trabajo</h3>
+            <ul class="skills-list">
+              <li class="skill-item">Lógica de programación</li>
+              <li class="skill-item">Detección de errores</li>
+              <li class="skill-item">Corrección de errores</li>
+              <li class="skill-item">Coordinación de equipo</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="widget news-widget" aria-labelledby="novedades-titulo">
+          <h2 id="novedades-titulo">Perfil en breve</h2>
+          <ul class="news-list">
+            <li><strong>Rol:</strong> Desarrollador Fullstack Junior.</li>
+            <li><strong>Interés:</strong> desarrollo de videojuegos.</li>
+            <li><strong>Fortaleza:</strong> encontrar y corregir errores.</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <p>© <span id="current-year"></span> Alexiel Retamales · Desarrollado con HTML, CSS y JavaScript.</p>
+      <a href="#inicio">Volver al inicio ↑</a>
+    </footer>
+  </div>
+
+  <button class="back-top" id="back-top" type="button" aria-label="Volver al inicio">↑</button>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
